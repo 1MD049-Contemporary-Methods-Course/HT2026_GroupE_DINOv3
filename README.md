@@ -1,8 +1,8 @@
 # HT2026 Group E: V-JEPA 2
 
-Olivia Buhr
-Marco Maria Mosconi
-Manolis Vettas
+- Olivia Buhr  
+- Marco Maria Mosconi 
+- Manolis Vettas  
 
 ## Project Structure
 
