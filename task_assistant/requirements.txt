@@ -1,0 +1,10 @@
+# CPU build of PyTorch by default. On an NVIDIA GPU, drop the extra index to get the CUDA build.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+transformers>=4.53
+accelerate
+opencv-python
+numpy
+Pillow
+# GPU only, for 4/8-bit Qwen (--quant): bitsandbytes
