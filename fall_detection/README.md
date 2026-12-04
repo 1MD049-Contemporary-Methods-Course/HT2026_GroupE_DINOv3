@@ -34,7 +34,7 @@ Red banner = **FALL DETECTED** (NOW above 0.6), orange = **WARNING** (WARN above
 
 ### NOW head, test clips from people never seen in training
  
-![NOW head confusion matrix](figures/confusion_now.png)
+![NOW head confusion matrix](figures/NOWhead.png)
  
 *Rows = true class, columns = predicted class.*
  
